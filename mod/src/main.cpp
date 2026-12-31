@@ -319,7 +319,7 @@ class $modify(BridgeScheduler, CCScheduler) {
                     won = false;
                     waitingForLayer = true;
                     freshLayer = nullptr;
-                    CCDirector::sharedDirector()->replaceScene(PlayLayer::scene(level, false, false));
+                    CCDirector::sharedDirector()->replaceScene(PlayLayer::scene(level, false));
                     // The current level is going away: answer, then stop handling commands until
                     // the new level is ready (see the top of this function).
                     if (!sendLine("OK\n")) dropClient(pl);
