@@ -355,8 +355,8 @@ class $modify(BridgeScheduler, CCScheduler) {
 
 class $modify(BridgePlayLayer, PlayLayer) {
     // Remember the PlayLayer created after a LEVEL command, to know when the new level is ready
-    bool init(GJGameLevel* level, bool useReplay, bool dontCreateObjects) {
-        if (!PlayLayer::init(level, useReplay, dontCreateObjects)) return false;
+    bool init(GJGameLevel* level, bool dontCreateObjects) {
+        if (!PlayLayer::init(level, dontCreateObjects)) return false;
         if (bridge::waitingForLayer) bridge::freshLayer = this;
         return true;
     }
